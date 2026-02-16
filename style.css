@@ -1,0 +1,305 @@
+
+style.css
+
+
+
+:root {
+    --primary: #003366;
+    /* Deep Blue - Trust/Logistics */
+    --secondary: #228B22;
+    /* Green - Nature/Path */
+    --accent: #FFD700;
+    /* Yellow - Camino Arrow */
+    --text-dark: #1a1a1a;
+    --text-light: #f4f4f4;
+    --white: #ffffff;
+    --bg-light: #f9fbfd;
+    --shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    --radius: 12px;
+    --transition: all 0.3s ease;
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: 'Outfit', 'Inter', sans-serif;
+    color: var(--text-dark);
+    background-color: var(--bg-light);
+    line-height: 1.6;
+}
+/* Layout */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+section {
+    padding: 80px 0;
+}
+/* Typography */
+h1,
+h2,
+h3 {
+    font-weight: 700;
+    line-height: 1.2;
+}
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 2.5rem;
+    color: var(--primary);
+}
+/* Navbar */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    padding: 15px 0;
+}
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 800;
+    font-size: 1.5rem;
+    color: var(--primary);
+    text-decoration: none;
+}
+.logo-wrapper {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.main-logo-svg {
+    width: 100%;
+    height: 100%;
+}
+.nav-btn {
+    padding: 8px 25px !important;
+}
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-dark);
+    font-weight: 500;
+    transition: var(--transition);
+}
+.nav-links a:hover {
+    color: var(--secondary);
+}
+/* Hero */
+.hero {
+    background: linear-gradient(135deg, var(--primary) 0%, #004d99 100%);
+    color: var(--white);
+    padding: 160px 0 100px;
+    text-align: center;
+    clip-path: ellipse(150% 100% at 50% 0%);
+}
+.hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+}
+.hero p {
+    font-size: 1.25rem;
+    max-width: 800px;
+    margin: 0 auto 40px;
+    opacity: 0.9;
+}
+.btn {
+    display: inline-block;
+    padding: 15px 35px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: var(--transition);
+    cursor: pointer;
+    border: none;
+}
+.btn-primary {
+    background: var(--secondary);
+    color: var(--white);
+    box-shadow: 0 4px 15px rgba(34, 139, 34, 0.3);
+}
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(34, 139, 34, 0.4);
+    background: #1e7a1e;
+}
+/* Services / Features */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+.feature-card {
+    background: var(--white);
+    padding: 40px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    text-align: center;
+    transition: var(--transition);
+}
+.feature-card:hover {
+    transform: translateY(-10px);
+}
+.feature-card i {
+    font-size: 2.5rem;
+    color: var(--secondary);
+    margin-bottom: 20px;
+    display: block;
+}
+/* Routes List */
+.routes-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.route-stage {
+    background: var(--white);
+    border-left: 5px solid var(--secondary);
+    padding: 25px;
+    border-radius: 0 var(--radius) var(--radius) 0;
+    box-shadow: var(--shadow);
+}
+.route-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+.route-header h3 {
+    color: var(--primary);
+}
+.accommodations-list {
+    margin-top: 20px;
+    display: none;
+    /* Initially hidden */
+}
+.accommodations-list ul {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 10px;
+    width: 100%;
+}
+.accommodations-list h4 {
+    grid-column: 1 / -1;
+    color: var(--primary);
+    margin: 15px 0 5px;
+    font-size: 1rem;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 5px;
+}
+.accommodations-list li {
+    padding: 8px 15px;
+    background: #f8fafc;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    border: 1px solid #e2e8f0;
+    transition: var(--transition);
+}
+.accommodations-list li:hover {
+    border-color: var(--secondary);
+    background: #f0fff4;
+}
+/* Booking Form */
+.booking-section {
+    background: var(--primary);
+    color: var(--white);
+}
+.booking-form {
+    max-width: 600px;
+    margin: 0 auto;
+    background: var(--white);
+    padding: 40px;
+    border-radius: var(--radius);
+    color: var(--text-dark);
+}
+.form-group {
+    margin-bottom: 20px;
+}
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-family: inherit;
+}
+/* FAQ Accordion */
+.faq-item {
+    margin-bottom: 15px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    overflow: hidden;
+}
+.faq-question {
+    background: var(--white);
+    padding: 20px;
+    cursor: pointer;
+    font-weight: 600;
+    display: flex;
+    justify-content: space-between;
+}
+.faq-answer {
+    padding: 0 20px 20px;
+    background: var(--white);
+    display: none;
+}
+/* Footer */
+footer {
+    background: #111;
+    color: #888;
+    padding: 60px 0 30px;
+    text-align: center;
+}
+.footer-content {
+    margin-bottom: 40px;
+}
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 20px;
+}
+.footer-links a {
+    color: #888;
+    text-decoration: none;
+}
+/* Responsive */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+    .nav-links {
+        display: none;
+    }
+    .section-title {
+        font-size: 2rem;
+    }
+}

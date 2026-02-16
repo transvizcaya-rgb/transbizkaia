@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRANSBIZKAIA | Transporte de Equipaje Camino del Norte</title>
+    <meta name="description"
+        content="Servicio profesional de transporte de mochilas y maletas en el Camino del Norte. Confianza y puntualidad para tu peregrinación.">
+    <!-- Favicon & PWA -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#003366">
+    <link rel="apple-touch-icon" href="https://via.placeholder.com/180x180.png?text=TB">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="container nav-content">
+            <a href="#" class="logo">
+                <div class="logo-wrapper">
+                    <!-- Logo representativo: Concha (Azul/Blanco), Flecha (Amarilla) y Hoja (Verde) -->
+                    <svg viewBox="0 0 100 100" class="main-logo-svg">
+                        <!-- Concha de Santiago -->
+                        <path d="M50 10 C30 10 10 30 10 60 C10 80 30 90 50 90 C70 90 90 80 90 60 C90 30 70 10 50 10 Z"
+                            fill="#003366" />
+                        <path d="M50 20 L40 80 M50 20 L30 75 M50 20 L20 65 M50 20 L60 80 M50 20 L70 75 M50 20 L80 65"
+                            stroke="#ffffff" stroke-width="2" />
+                        <!-- Flecha Amarilla -->
+                        <path d="M40 50 L60 50 M60 50 L55 45 M60 50 L55 55" stroke="#FFD700" stroke-width="5"
+                            fill="none" stroke-linecap="round" />
+                        <!-- Hoja Verde -->
+                        <path d="M65 30 C75 20 85 30 75 40 C65 50 55 40 65 30" fill="#228B22" />
+                    </svg>
+                </div>
+                TRANSBIZKAIA
+            </a>
+            <div class="nav-links">
+                <a href="#inicio">Inicio</a>
+                <a href="#etapas">Etapas</a>
+                <a href="#faq">Preguntas</a>
+                <a href="#reserva" class="btn btn-primary nav-btn">Reservar Ya</a>
+            </div>
+        </div>
+    </nav>
+    <section id="inicio" class="hero">
+        <div class="container">
+            <h1>Transporte de equipaje de confianza en el Camino del Norte</h1>
+            <p>Servicio profesional de Irun a Bilbao (y ahora hasta Castro Urdiales). Llevamos tus pertenencias con
+                seguridad y puntualidad.</p>
+            <a href="#reserva" class="btn btn-primary">Hacer Reserva Directa</a>
+        </div>
+    </section>
+    <section id="servicios">
+        <div class="container">
+            <h2 class="section-title">¿Por qué TRANSBIZKAIA?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i>🎒</i>
+                    <h3>Seguridad 15-18kg</h3>
+                    <p>Transportamos mochilas (hasta 15kg) y maletas (hasta 18kg) con total garantía.</p>
+                </div>
+                <div class="feature-card">
+                    <i>📍</i>
+                    <h3>Cobertura Local</h3>
+                    <p>Conocemos cada rincón del Camino. Recogida a las 8:00 AM y entrega temprana.</p>
+                </div>
+                <div class="feature-card">
+                    <i>📱</i>
+                    <h3>Gestión Fácil</h3>
+                    <p>Reserva en segundos vía web o WhatsApp. Atención personalizada 24/7.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="etapas" style="background: #f0f4f8;">
+        <div class="container">
+            <h2 class="section-title">Rutas y Alojamientos</h2>
+            <div class="routes-container">
+                <!-- Etapa 1 -->
+                <div class="route-stage">
+                    <div class="route-header" onclick="toggleAccom(this)">
+                        <h3>1. Irun / Hondarribia → Donostia</h3>
+                        <span>▼</span>
+                    </div>
+                    <div class="accommodations-list">
+                        <h4>Irun / Hondarribia</h4>
+                        <ul>
+                            <li>Albergue Jakobi</li>
+                            <li>Hotel Alcazar</li>
+                            <li>Hotel Aitana</li>
+                            <li>Pensión Bowling</li>
+                            <li>Hotel Urdanibia Park</li>
+                            <li>Hotel Palacete</li>
+                            <li>Hotel Río Bidasoa</li>
+                            <li>Parador de Hondarribia</li>
+                        </ul>
+                        <h4>Hendaya</h4>
+                        <ul>
+                            <li>Hotel Santiago</li>
+                            <li>Hotel Bellevue</li>
+                        </ul>
+                        <h4>Pasajes (Etapa intermedia)</h4>
+                        <ul>
+                            <li>Hotel Donibanea</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Etapa 2 -->
+                <div class="route-stage">
+                    <div class="route-header" onclick="toggleAccom(this)">
+                        <h3>2. Donostia → Zarautz</h3>
+                        <span>▼</span>
+                    </div>
+                    <div class="accommodations-list">
+                        <h4>Donostia - San Sebastián</h4>
+                        <ul>
+                            <li>Albergue Ondarreta "La Sirena"</li>
+                            <li>Koba Hostel</li>
+                            <li>Intelier Villa Katalina</li>
+                            <li>Nuvō Hotel Boutique</li>
+                            <li>Hotel Parma</li>
+                            <li>Hostel Cats</li>
+                            <li>Hostel Down Town River</li>
+                            <li>Hostel Room in the city</li>
+                            <li>Pensión Kursaal</li>
+                            <li>Pensión Amara</li>
+                            <li>Hotel Silken Amara Plaza</li>
+                            <li>Sercotel Europa</li>
+                            <li>Sercotel Codina</li>
+                            <li>Hotel Welcome Gros</li>
+                            <li>Pensión Artea</li>
+                            <li>Pensión Donostiarra</li>
+                            <li>Pensión Kaia</li>
+                            <li>Pensión San Fermín</li>
+                            <li>Okako Hotel</li>
+                            <li>Hotel Maria Cristina</li>
+                            <li>Hotel de Londres</li>
+                        </ul>
+                        <h4>Orio (Etapa intermedia)</h4>
+                        <ul>
+                            <li>Pensión Amalur</li>
+                            <li>Apartamentos Mirotza Rooms</li>
+                            <li>Hotel Txanka Erreka</li>
+                            <li>Hotel Talasso Villa Antilla</li>
+                            <li>Hostal Xaloa</li>
+                        </ul>
+                        <h4>Zarautz</h4>
+                        <ul>
+                            <li>Hostel Zarautz</li>
+                            <li>Hotel Olatu</li>
+                            <li>Blai Blai Hostel</li>
+                            <li>Pensión Musika Plaza</li>
+                            <li>Hotel Alameda</li>
+                            <li>Hotel Ur Bare</li>
+                            <li>Hotel Zarauz</li>
+                            <li>Kein Hostel</li>
+                            <li>Hotel Norte</li>
+                            <li>Pensión Ipar</li>
+                            <li>Somn Hip Suites</li>
+                            <li>Hotel Azkue</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Etapa 3 -->
+                <div class="route-stage">
+                    <div class="route-header" onclick="toggleAccom(this)">
+                        <h3>3. Zarautz → Deba / Itziar</h3>
+                        <span>▼</span>
+                    </div>
+                    <div class="accommodations-list">
+                        <h4>Getaria</h4>
+                        <ul>
+                            <li>Albergue Akarregi-Kanpaia</li>
+                            <li>Pensión Getariano</li>
+                            <li>Hotel Itxasgain</li>
+                            <li>Pensión Iribar</li>
+                            <li>Pensión Katrapona</li>
+                            <li>Pensión Aristondo</li>
+                            <li>Hotel Saiaz Getaria</li>
+                            <li>Hotel Iturregi</li>
+                            <li>Hotel Gaintza</li>
+                        </ul>
+                        <h4>Zumaia</h4>
+                        <ul>
+                            <li>Hotel Flysch</li>
+                            <li>Hotel Zumaia</li>
+                            <li>Hotel Talaso Zelai</li>
+                            <li>Pensión Goiko</li>
+                        </ul>
+                        <h4>Itziar / Deba</h4>
+                        <ul>
+                            <li>Albergue Geltoki-la Estación</li>
+                            <li>Agroturismo Donibane</li>
+                            <li>Hotel Perlakua-Saka</li>
+                            <li>Agroturismo Arriola Txiki</li>
+                            <li>Agroturismo Erlete Goikoa</li>
+                            <li>Hotel Hiru Uhinak</li>
+                            <li>Hotel Kanala</li>
+                            <li>Pensión Zumardi</li>
+                        </ul>
+                        <h4>Mutriku</h4>
+                        <ul>
+                            <li>Casa Rural Pikua</li>
+                            <li>Rin Rooms</li>
+                            <li>Mendi Azpi Rooms</li>
+                            <li>Hotel Arbe</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Etapa 4 -->
+                <div class="route-stage">
+                    <div class="route-header" onclick="toggleAccom(this)">
+                        <h3>4. Deba → Markina-Xemein</h3>
+                        <span>▼</span>
+                    </div>
+                    <div class="accommodations-list">
+                        <h4>Markina-Xemein</h4>
+                        <ul>
+                            <li>Casa Rural Ikestei</li>
+                            <li>Apartamentos Arriaga</li>
+                            <li>Casa Rural Intxauspe</li>
+                            <li>Hotel Antsotegi</li>
+                            <li>Pensión Txomin Ostatua</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Etapa 5 -->
+                <div class="route-stage">
+                    <div class="route-header" onclick="toggleAccom(this)">
+                        <h3>5. Markina-Xemein → Gernika-Lumo</h3>
+                        <span>▼</span>
+                    </div>
+                    <div class="accommodations-list">
+                        <h4>Bolibar / Munitibar (Etapa intermedia)</h4>
+                        <ul>
+                            <li>Albergue Usandi</li>
+                            <li>Monasterio de Zenarruza</li>
+                            <li>Casa Rural Garro</li>
+                        </ul>
+                        <h4>Gernika / Mendata</h4>
+                        <ul>
+                            <li>Akelarre Ostatua</li>
+                            <li>Caserío Pozueta</li>
+                            <li>Apartamentos Gernihost</li>
+                            <li>Hotel Gernika</li>
+                            <li>Pensión Boliña</li>
+                            <li>Neguetxea Boutique Guest House</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Etapa 6 -->
+                <div class="route-stage">
+                    <div class="route-header" onclick="toggleAccom(this)">
+                        <h3>6. Gernika-Lumo → Lezama</h3>
+                        <span>▼</span>
+                    </div>
+                    <div class="accommodations-list">
+                        <h4>Larrabetzu / Lezama / Zamudio</h4>
+                        <ul>
+                            <li>Casa Rural Madarian</li>
+                            <li>Hotel Aretxarte</li>
+                            <li>Agroturismo Miamendi</li>
+                            <li>Hotel Rural Matsa</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Etapa 7 -->
+                <div class="route-stage">
+                    <div class="route-header" onclick="toggleAccom(this)">
+                        <h3>7. Lezama → Bilbao</h3>
+                        <span>▼</span>
+                    </div>
+                    <div class="accommodations-list">
+                        <h4>Bilbao (Recepción 24h)</h4>
+                        <ul>
+                            <li>Bilbao Hostel</li>
+                            <li>BBK Bilbao Good Hostel</li>
+                            <li>Catalonia Gran Vía Bilbao</li>
+                            <li>Ibis Budget Bilbao Arrigorriaga</li>
+                            <li>Hotel Ercilla</li>
+                            <li>Hotel Carlton</li>
+                            <li>Hotel Silken Indautxu</li>
+                            <li>Hotel Miró</li>
+                            <li>Ibis Bilbao Centro</li>
+                            <li>Poshtel Bilbao</li>
+                            <li>Cosmov Bilbao Hotel</li>
+                            <li>Petit Palace Arana</li>
+                            <li>Bilder Boutique Hotel</li>
+                            <li>Letoh Letoh Bilbao</li>
+                            <li>Pension Bilbao</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Nueva Etapa 8 -->
+                <div class="route-stage">
+                    <div class="route-header" onclick="toggleAccom(this)">
+                        <h3>8. Bilbao → Portugalete [NUEVA]</h3>
+                        <span>▼</span>
+                    </div>
+                    <div class="accommodations-list">
+                        <h4>Portugalete</h4>
+                        <ul>
+                            <li>Gran Hotel Puente Colgante</li>
+                            <li>Hostal Santa María</li>
+                            <li>Hotel Palacio de Oriol</li>
+                            <li>Pensión Buenavista</li>
+                            <li>Pensión La Guía</li>
+                            <li>Albergue Bideona</li>
+                            <li>Hostel A Un Paso</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Nueva Etapa 9 -->
+                <div class="route-stage">
+                    <div class="route-header" onclick="toggleAccom(this)">
+                        <h3>9. Portugalete → Muskiz [NUEVA]</h3>
+                        <span>▼</span>
+                    </div>
+                    <div class="accommodations-list">
+                        <h4>Muskiz / Pobeña</h4>
+                        <ul>
+                            <li>Casa rural Mugarri</li>
+                            <li>Hotel Palacio Muñatones</li>
+                            <li>Albergue de Muskiz</li>
+                            <li>Casa Rural Pobeña</li>
+                        </ul>
+                        <h4>Ontón (Etapa intermedia)</h4>
+                        <ul>
+                            <li>Hotel Restaurante El Haya</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Nueva Etapa 10 -->
+                <div class="route-stage">
+                    <div class="route-header" onclick="toggleAccom(this)">
+                        <h3>10. Muskiz → Castro Urdiales [NUEVA]</h3>
+                        <span>▼</span>
+                    </div>
+                    <div class="accommodations-list">
+                        <h4>Castro Urdiales</h4>
+                        <ul>
+                            <li>Hotel Las Rocas</li>
+                            <li>Pensión Ardigales</li>
+                            <li>Pensión Jade</li>
+                            <li>Pensión Catamarán</li>
+                            <li>Albergue del Camping de Castro</li>
+                            <li>Hostel Islares</li>
+                            <li>Hotel Arenillas</li>
+                            <li>Hostería Villa De Castro</li>
+                            <li>Pensión La Mar</li>
+                            <li>Hotel Agua Viva & Spa</li>
+                            <li>Hotel La Ronda</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="faq">
+        <div class="container">
+            <h2 class="section-title">Preguntas Frecuentes</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">¿Cuándo recogen mi equipaje? <span>+</span>
+                    </div>
+                    <div class="faq-answer">Recogemos su equipaje a partir de las 8:00 AM en la recepción de su
+                        alojamiento.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">¿Cuál es el peso máximo? <span>+</span></div>
+                    <div class="faq-answer">Hasta 15 kg para mochilas y bolsos normales, y hasta 18 kg para maletas con
+                        ruedas.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">¿Cómo hago la reserva? <span>+</span></div>
+                    <div class="faq-answer">Puedes usar el formulario a continuación o enviarnos un WhatsApp al (+34)
+                        658 720 382.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="reserva" class="booking-section">
+        <div class="container">
+            <h2 class="section-title" style="color: white;">Reserva Intuitiva</h2>
+            <form class="booking-form" id="reservaForm">
+                <div class="form-group">
+                    <label>Nombre del Peregrino</label>
+                    <input type="text" placeholder="Tu nombre completo" required>
+                </div>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <div class="form-group">
+                        <label>Origen (Alojamiento)</label>
+                        <input type="text" placeholder="Hotel/Albergue actual" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Destino (Próximo Alojamiento)</label>
+                        <input type="text" placeholder="Próxima parada" required>
+                    </div>
+                </div>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <div class="form-group">
+                        <label>Fecha del Traslado</label>
+                        <input type="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Número de Bultos</label>
+                        <input type="number" min="1" value="1" required>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 10px;">Confirmar Reserva
+                    vía WhatsApp</button>
+            </form>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <h3>TRANSBIZKAIA - Mikel Karabias</h3>
+                <p>Móvil: (+34) 658 720 382 | Email: transvizcaya@gmail.com</p>
+            </div>
+            <div class="footer-links">
+                <a href="#inicio">Inicio</a>
+                <a href="#etapas">Etapas</a>
+                <a href="#faq">FAQ</a>
+            </div>
+            <p>&copy; 2026 Transbizkaia. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>
